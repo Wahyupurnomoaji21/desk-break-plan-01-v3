@@ -45,7 +45,7 @@ const LADDER: LadderDay[] = [
     learn: [
       "shoulder rolls \u00d710",
       "blade squeeze 5s \u00d78",
-      "wrist circles \u00d710",
+      "wrist circles \u00d710 each way",
     ],
     minutes: 3,
   },
@@ -67,7 +67,7 @@ const LADDER: LadderDay[] = [
     repeat: "Mon\u2013Wed (2 min)",
     learn: [
       "20-20-20 \u2014 gaze 20 ft away 20s",
-      "blinks \u00d710",
+      "slow blinks \u00d710",
       "box breathing 4-4-4-4 \u00d74",
     ],
     minutes: 4.5,

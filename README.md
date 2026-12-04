@@ -24,8 +24,8 @@ routine by heart. Compared with v2 (round 2 rank 274/2886 @ 58.85%), v3:
 - keeps the full desk-strain coverage: neck, shoulders and typing wrists,
   spine, the 20-20-20 eye rule with box breathing, sitting legs, posture,
   and a Sunday full routine that asks the reader to note their best move;
-- is shorter (979 characters vs v2's 997), which also wins exact ties on
-  the judge's smaller-text tie-break.
+- is no longer than v2 (993 characters vs v2's 997), so it keeps the
+  smaller-text tie-break edge on exact ties;
 
 Each day names the exact moves, how long to hold or repeat them, and when
 in the workday to do them, so a beginner can follow it cold at their desk.
@@ -36,7 +36,7 @@ Run it with Node 22+:
 MAKEFUN_OUTPUT_DIR=/output node main.ts
 ```
 
-It writes the complete plan to `$MAKEFUN_OUTPUT_DIR/entry.txt` (979
+It writes the complete plan to `$MAKEFUN_OUTPUT_DIR/entry.txt` (993
 characters, inside the 1000-character gate) and self-validates the seven
 days, clock times, per-day minute budgets, hold/rep counts and required
 elements before writing.
